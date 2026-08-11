@@ -36,8 +36,8 @@ Sou estudante de graduação na **PUC Minas (Coração Eucarístico)** e desenvo
 ## 📊 Estatísticas do GitHub
 
 <p align="left">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=pedro-asv&show_icons=true&theme=radical&include_all_commits=true&count_private=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pedro-asv&layout=compact&langs_count=7&theme=tokyonight" />
+  <img height="180em" src="https://github-readme-stats-psi-eosin-91.vercel.app/api?username=pedro-asv&show_icons=true&theme=radical&include_all_commits=true&count_private=true&cache_bust=1" />
+  <img height="180em" src="https://github-readme-stats-psi-eosin-91.vercel.app/api/top-langs/?username=pedro-asv&layout=compact&langs_count=7&theme=tokyonight&cache_bust=1" />
 </p>
 
 ---
